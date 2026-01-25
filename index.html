@@ -18,11 +18,11 @@
     <meta property="og:title" content="Empanada Paisana™ | Sabor Colombiano Auténtico">
     <meta property="og:description"
         content="50 años de tradición paisa. Empanadas artesanales con el sabor de nuestra tierra.">
-    <meta property="og:image" content="images/empanada paisana logo.png">
+    <meta property="og:image" content="images/logo empanada paisana.png">
 
     <!-- Favicon -->
-    <link rel="icon" type="image/png" href="images/empanada paisana logo.png">
-    <meta name="theme-color" content="#1E3A5F">
+    <link rel="icon" type="image/png" href="images/logo empanada paisana.png">
+    <meta name="theme-color" content="#604037">
 
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -39,13 +39,13 @@
                 extend: {
                     colors: {
                         brand: {
-                            navy: '#1E3A5F',      // Azul marino del logo
-                            navyDark: '#152C4A',  // Azul más oscuro
-                            yellow: '#F5B041',    // Amarillo empanada
-                            orange: '#E67E22',    // Naranja acento
-                            cream: '#FFF8F0',     // Crema cálido
-                            warmWhite: '#FFFDF9', // Blanco cálido
-                            gray: '#6B7280',
+                            navy: '#604037',      // Paisana Brown (marrón)
+                            navyDark: '#4A312A',  // Paisana Brown oscuro
+                            yellow: '#FFC107',    // Golden Maize (dorado)
+                            orange: '#E6A800',    // Golden Maize oscuro
+                            cream: '#FFFBE1',     // Warm Cream (crema)
+                            warmWhite: '#FFFDF5', // Crema más claro
+                            gray: '#212121',      // Charcoal (carbón)
                         }
                     },
                     fontFamily: {
@@ -75,8 +75,8 @@
 
     <style>
         ::selection {
-            background-color: #F5B041;
-            color: #1E3A5F;
+            background-color: #FFC107;
+            color: #604037;
         }
 
         body {
@@ -84,7 +84,7 @@
         }
 
         .hero-gradient {
-            background: linear-gradient(135deg, #FFF8F0 0%, #FFFDF9 50%, #FFF8F0 100%);
+            background: linear-gradient(135deg, #FFFBE1 0%, #FFFDF5 50%, #FFFBE1 100%);
         }
 
         /* Removed gradient - using solid colors */
@@ -95,11 +95,11 @@
 
         .card-hover:hover {
             transform: translateY(-8px);
-            box-shadow: 0 20px 40px rgba(30, 58, 95, 0.15);
+            box-shadow: 0 20px 40px rgba(96, 64, 55, 0.15);
         }
 
         .empanada-shadow {
-            filter: drop-shadow(0 10px 20px rgba(245, 176, 65, 0.3));
+            filter: drop-shadow(0 10px 20px rgba(255, 193, 7, 0.3));
         }
     </style>
 </head>
@@ -152,28 +152,29 @@
 
                     <!-- Logo -->
                     <a href="#" class="flex-shrink-0">
-                        <img src="images/empanada paisana logo.png" alt="Empanada Paisana Logo" class="h-14 md:h-16">
+                        <img src="images/logo empanada paisana.png" alt="Empanada Paisana Logo" class="h-14 md:h-16">
                     </a>
 
                     <!-- Desktop Menu -->
                     <div class="hidden lg:flex items-center gap-8">
-                        <a href="#" class="text-brand-orange font-bold">Inicio</a>
-                        <a href="#historia"
-                            class="text-brand-navy hover:text-brand-orange font-medium transition">Historia</a>
-                        <a href="#producto"
-                            class="text-brand-navy hover:text-brand-orange font-medium transition">Producto</a>
-                        <a href="#galeria"
-                            class="text-brand-navy hover:text-brand-orange font-medium transition">Galería</a>
-                        <a href="#franquicias"
-                            class="text-brand-navy hover:text-brand-orange font-medium transition">Franquicias</a>
-                        <a href="#contacto"
-                            class="text-brand-navy hover:text-brand-orange font-medium transition">Contacto</a>
+                        <a href="#" class="text-brand-orange font-bold" data-i18n="nav_home">Inicio</a>
+                        <a href="#historia" class="text-brand-navy hover:text-brand-orange font-medium transition"
+                            data-i18n="nav_history">Historia</a>
+                        <a href="#producto" class="text-brand-navy hover:text-brand-orange font-medium transition"
+                            data-i18n="nav_product">Producto</a>
+                        <a href="#galeria" class="text-brand-navy hover:text-brand-orange font-medium transition"
+                            data-i18n="nav_gallery">Galería</a>
+                        <a href="#franquicias" class="text-brand-navy hover:text-brand-orange font-medium transition"
+                            data-i18n="nav_franchise">Franquicias</a>
+                        <a href="#contacto" class="text-brand-navy hover:text-brand-orange font-medium transition"
+                            data-i18n="nav_contact">Contacto</a>
                     </div>
 
                     <!-- CTA Button -->
                     <div class="hidden lg:block">
                         <a href="#contacto"
-                            class="bg-brand-orange text-white px-6 py-3 rounded-lg font-bold hover:bg-brand-yellow hover:text-brand-navy transition-all shadow-md">
+                            class="bg-brand-orange text-white px-6 py-3 rounded-lg font-bold hover:bg-brand-yellow hover:text-brand-navy transition-all shadow-md"
+                            data-i18n="btn_talk">
                             ¡Hablemos!
                         </a>
                     </div>
@@ -201,21 +202,25 @@
                 <i data-lucide="x" class="w-7 h-7"></i>
             </button>
 
-            <img src="images/empanada paisana logo.png" alt="Logo" class="h-28 mb-6">
+            <img src="images/logo empanada paisana.png" alt="Logo" class="h-28 mb-6">
 
             <a href="#historia"
-                class="mobile-link text-3xl font-bold text-white hover:text-brand-yellow transition-colors py-2">Nuestra
+                class="mobile-link text-3xl font-bold text-white hover:text-brand-yellow transition-colors py-2"
+                data-i18n="nav_history">Nuestra
                 Historia</a>
             <a href="#producto"
-                class="mobile-link text-3xl font-bold text-white hover:text-brand-yellow transition-colors py-2">Producto</a>
+                class="mobile-link text-3xl font-bold text-white hover:text-brand-yellow transition-colors py-2"
+                data-i18n="nav_product">Producto</a>
             <a href="#galeria"
-                class="mobile-link text-3xl font-bold text-white hover:text-brand-yellow transition-colors py-2">Galería</a>
+                class="mobile-link text-3xl font-bold text-white hover:text-brand-yellow transition-colors py-2"
+                data-i18n="nav_gallery">Galería</a>
             <a href="#franquicias"
-                class="mobile-link text-3xl font-bold text-white hover:text-brand-yellow transition-colors py-2">Franquicias</a>
+                class="mobile-link text-3xl font-bold text-white hover:text-brand-yellow transition-colors py-2"
+                data-i18n="nav_franchise">Franquicias</a>
 
             <a href="#contacto"
                 class="mobile-link mt-8 bg-gradient-to-r from-brand-orange to-brand-yellow text-white px-10 py-5 rounded-full font-bold text-xl flex items-center gap-3 shadow-lg">
-                <span>¡Hablemos!</span>
+                <span data-i18n="btn_talk">¡Hablemos!</span>
                 <i data-lucide="arrow-right" class="w-6 h-6"></i>
             </a>
         </div>
@@ -229,28 +234,31 @@
             <div class="space-y-8 z-10">
                 <div class="inline-flex items-center gap-2 px-4 py-2 bg-brand-yellow/20 rounded-full">
                     <span class="w-2 h-2 bg-brand-orange rounded-full animate-pulse"></span>
-                    <span class="text-sm font-semibold text-brand-orange">Desde 1970 • Tradición Paisa</span>
+                    <span class="text-sm font-semibold text-brand-orange" data-i18n="hero_tag">Desde 1970 • Tradición
+                        Paisa</span>
                 </div>
 
-                <h1 class="text-5xl md:text-7xl font-extrabold leading-tight text-brand-navy">
+                <h1 class="text-5xl md:text-7xl font-extrabold leading-tight text-brand-navy" data-i18n="hero_title">
                     El Sabor de<br>
                     <span class="text-brand-orange">Nuestra Tierra</span>
                 </h1>
 
-                <p class="text-xl text-brand-gray max-w-lg leading-relaxed">
+                <p class="text-xl text-brand-gray max-w-lg leading-relaxed" data-i18n="hero_desc">
                     Más de 50 años llevando el auténtico sabor de la empanada colombiana a tu mesa. Receta familiar,
                     ingredientes frescos, amor por la tradición.
                 </p>
 
                 <div class="flex flex-wrap gap-4">
                     <a href="#producto"
-                        class="group flex items-center gap-3 bg-brand-navy text-white px-8 py-4 rounded-full font-bold hover:bg-brand-navyDark transition-all hover:shadow-lg">
+                        class="group flex items-center gap-3 bg-brand-navy text-white px-8 py-4 rounded-full font-bold hover:bg-brand-navyDark transition-all hover:shadow-lg"
+                        data-i18n="btn_product">
                         Conoce Nuestro Producto
                         <i data-lucide="chevron-right"
                             class="w-5 h-5 group-hover:translate-x-1 transition-transform"></i>
                     </a>
                     <a href="#franquicias"
-                        class="flex items-center gap-3 border-2 border-brand-orange text-brand-orange px-8 py-4 rounded-full font-bold hover:bg-brand-orange hover:text-white transition-all">
+                        class="flex items-center gap-3 border-2 border-brand-orange text-brand-orange px-8 py-4 rounded-full font-bold hover:bg-brand-orange hover:text-white transition-all"
+                        data-i18n="btn_franchise">
                         Franquicias
                     </a>
                 </div>
@@ -259,15 +267,15 @@
                 <div class="flex gap-12 pt-8">
                     <div>
                         <div class="text-4xl font-extrabold text-brand-navy">50+</div>
-                        <div class="text-sm text-brand-gray">Años de Tradición</div>
+                        <div class="text-sm text-brand-gray" data-i18n="stat_years">Años de Tradición</div>
                     </div>
                     <div>
                         <div class="text-4xl font-extrabold text-brand-orange">100%</div>
-                        <div class="text-sm text-brand-gray">Artesanal</div>
+                        <div class="text-sm text-brand-gray" data-i18n="stat_artisan">Artesanal</div>
                     </div>
                     <div>
                         <div class="text-4xl font-extrabold text-brand-navy">3</div>
-                        <div class="text-sm text-brand-gray">Países</div>
+                        <div class="text-sm text-brand-gray" data-i18n="stat_countries">Países</div>
                     </div>
                 </div>
             </div>
@@ -275,7 +283,7 @@
             <!-- Hero Image -->
             <div class="relative flex justify-center items-center">
                 <div class="absolute w-[500px] h-[500px] bg-brand-yellow/30 rounded-full blur-[100px]"></div>
-                <img src="images/empanadas-platter.png" alt="Empanadas Paisanas doradas y crujientes"
+                <img src="images/home.webp" alt="Empanadas Paisanas doradas y crujientes"
                     class="relative z-10 w-full max-w-lg rounded-3xl shadow-2xl animate-float empanada-shadow" />
             </div>
         </div>
@@ -298,36 +306,38 @@
                 <!-- Image -->
                 <div class="relative">
                     <div class="absolute -top-4 -left-4 w-full h-full bg-brand-yellow/20 rounded-3xl"></div>
-                    <img src="images/kitchen-prep.png" alt="Manos preparando empanadas de forma artesanal"
+                    <img src="images/abuela.webp" alt="Manos preparando empanadas de forma artesanal"
                         class="relative z-10 rounded-3xl shadow-xl w-full" loading="lazy" />
                 </div>
 
                 <!-- Content -->
                 <div class="space-y-6">
                     <div class="inline-flex items-center gap-2 px-4 py-2 bg-brand-navy/10 rounded-full">
-                        <span class="text-sm font-semibold text-brand-navy">Nuestra Historia</span>
+                        <span class="text-sm font-semibold text-brand-navy" data-i18n="hist_tag">Nuestra Historia</span>
                     </div>
 
-                    <h2 class="text-4xl md:text-5xl font-bold text-brand-navy leading-tight">
+                    <h2 class="text-4xl md:text-5xl font-bold text-brand-navy leading-tight" data-i18n="hist_title">
                         De la cocina de mamá al mundo
                     </h2>
 
-                    <p class="text-lg text-brand-gray leading-relaxed">
+                    <p class="text-lg text-brand-gray leading-relaxed" data-i18n="hist_p1">
                         <strong class="text-brand-navy">No es solo masa y relleno.</strong> Es la memoria de
-                        generaciones. Empanada Paisana™ nació hace más de 50 años en una pequeña cocina en Antioquia,
-                        donde nuestra abuela perfeccionó una receta que ahora viaja por el mundo.
+                        generaciones. Empanada Paisana™ nació hace más de 50 años en una pequeña cocina en Apía,
+                        Risaralda,
+                        donde nuestra abuela "Mimia" perfeccionó una receta que ahora viaja por el mundo.
                     </p>
 
-                    <p class="text-lg text-brand-gray leading-relaxed">
+                    <p class="text-lg text-brand-gray leading-relaxed" data-i18n="hist_p2">
                         Cada empanada lleva consigo el <span class="text-brand-orange font-semibold">amor por lo
                             auténtico</span>, el respeto por los ingredientes y el orgullo de nuestra tierra paisa.
                     </p>
 
                     <blockquote class="border-l-4 border-brand-yellow pl-6 py-4 bg-brand-cream/50 rounded-r-xl">
-                        <p class="text-xl italic text-brand-navy">
+                        <p class="text-xl italic text-brand-navy" data-i18n="hist_quote">
                             "La nostalgia tiene sabor, y ese sabor es nuestra empanada."
                         </p>
-                        <cite class="text-sm text-brand-gray mt-2 block">— Fundadora, Empanada Paisana</cite>
+                        <cite class="text-sm text-brand-gray mt-2 block" data-i18n="hist_role">— Fundadora, Empanada
+                            Paisana</cite>
                     </blockquote>
                 </div>
             </div>
@@ -350,12 +360,12 @@
         <div class="max-w-7xl mx-auto px-6">
             <div class="text-center max-w-3xl mx-auto mb-16">
                 <div class="inline-flex items-center gap-2 px-4 py-2 bg-brand-orange/10 rounded-full mb-6">
-                    <span class="text-sm font-semibold text-brand-orange">Nuestro Producto</span>
+                    <span class="text-sm font-semibold text-brand-orange" data-i18n="prod_tag">Nuestro Producto</span>
                 </div>
-                <h2 class="text-4xl md:text-5xl font-bold text-brand-navy mb-6">
+                <h2 class="text-4xl md:text-5xl font-bold text-brand-navy mb-6" data-i18n="prod_title">
                     Hecha con Amor,<br>Perfecta por Tradición
                 </h2>
-                <p class="text-lg text-brand-gray">
+                <p class="text-lg text-brand-gray" data-i18n="prod_desc">
                     Cada empanada es una obra de arte culinaria: masa de maíz crocante, relleno jugoso y el sazón que
                     solo la tradición puede dar.
                 </p>
@@ -368,8 +378,8 @@
                     <div class="w-16 h-16 bg-brand-yellow/20 rounded-2xl flex items-center justify-center mx-auto mb-6">
                         <i data-lucide="award" class="w-8 h-8 text-brand-orange"></i>
                     </div>
-                    <h3 class="text-xl font-bold text-brand-navy mb-3">Receta Maestra</h3>
-                    <p class="text-brand-gray">
+                    <h3 class="text-xl font-bold text-brand-navy mb-3" data-i18n="card_recipe_title">Receta Maestra</h3>
+                    <p class="text-brand-gray" data-i18n="card_recipe_desc">
                         Inspirada en la cocina paisa auténtica. Más de 50 años perfeccionando cada detalle.
                     </p>
                 </div>
@@ -379,8 +389,9 @@
                     <div class="w-16 h-16 bg-brand-yellow/20 rounded-2xl flex items-center justify-center mx-auto mb-6">
                         <i data-lucide="leaf" class="w-8 h-8 text-brand-orange"></i>
                     </div>
-                    <h3 class="text-xl font-bold text-brand-navy mb-3">Ingredientes Frescos</h3>
-                    <p class="text-brand-gray">
+                    <h3 class="text-xl font-bold text-brand-navy mb-3" data-i18n="card_fresh_title">Ingredientes Frescos
+                    </h3>
+                    <p class="text-brand-gray" data-i18n="card_fresh_desc">
                         Maíz de verdad, vegetales frescos y carne seleccionada. Sin conservantes artificiales.
                     </p>
                 </div>
@@ -390,8 +401,8 @@
                     <div class="w-16 h-16 bg-brand-yellow/20 rounded-2xl flex items-center justify-center mx-auto mb-6">
                         <i data-lucide="heart" class="w-8 h-8 text-brand-orange"></i>
                     </div>
-                    <h3 class="text-xl font-bold text-brand-navy mb-3">Hecha a Mano</h3>
-                    <p class="text-brand-gray">
+                    <h3 class="text-xl font-bold text-brand-navy mb-3" data-i18n="card_hands_title">Hecha a Mano</h3>
+                    <p class="text-brand-gray" data-i18n="card_hands_desc">
                         Cada empanada es moldeada con cariño, siguiendo el método tradicional de nuestras abuelas.
                     </p>
                 </div>
@@ -404,38 +415,55 @@
         <div class="max-w-7xl mx-auto px-6">
             <div class="text-center mb-16">
                 <div class="inline-flex items-center gap-2 px-4 py-2 bg-brand-navy/10 rounded-full mb-6">
-                    <span class="text-sm font-semibold text-brand-navy">Galería</span>
+                    <span class="text-sm font-semibold text-brand-navy" data-i18n="gal_tag">Galería</span>
                 </div>
-                <h2 class="text-4xl md:text-5xl font-bold text-brand-navy">
+                <h2 class="text-4xl md:text-5xl font-bold text-brand-navy" data-i18n="gal_title">
                     El Arte de la Empanada
                 </h2>
             </div>
 
-            <!-- Image Grid -->
+            <!-- Image Grid - 7 images (1-7) in balanced layout -->
             <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                <!-- Image 1 - Large main (spans 2 cols, 2 rows) -->
                 <div class="col-span-2 row-span-2 rounded-3xl overflow-hidden group">
-                    <img src="images/hero-empanadas.png" alt="Empanadas doradas recién hechas"
+                    <img src="images/empanada1.webp" alt="Empanadas doradas recién hechas"
                         class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
                         loading="lazy" />
                 </div>
+                <!-- Image 2 -->
                 <div class="rounded-3xl overflow-hidden group">
-                    <img src="images/maiz-texture.png" alt="Maíz fresco para nuestras empanadas"
+                    <img src="images/empanada2.webp" alt="Preparación del relleno tradicional"
                         class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
                         loading="lazy" />
                 </div>
+                <!-- Image 3 -->
                 <div class="rounded-3xl overflow-hidden group">
-                    <img src="images/empanada-detail.png" alt="Empanada abierta mostrando el relleno"
+                    <img src="images/empanada3.webp" alt="Manos moldeando empanadas"
                         class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
                         loading="lazy" />
                 </div>
+                <!-- Image 4 -->
                 <div class="rounded-3xl overflow-hidden group">
-                    <img src="images/kitchen-prep.png" alt="Preparación artesanal de empanadas"
+                    <img src="images/empanada4.webp" alt="Empanadas artesanales"
                         class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
                         loading="lazy" />
                 </div>
+                <!-- Image 5 -->
                 <div class="rounded-3xl overflow-hidden group">
-                    <img src="images/empanada-serving.png" alt="Servicio de empanadas premium"
+                    <img src="images/empanada5.webp" alt="Abuela preparando empanadas"
                         class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
+                        loading="lazy" />
+                </div>
+                <!-- Image 6 - Wide (spans 2 cols) -->
+                <div class="col-span-2 rounded-3xl overflow-hidden group">
+                    <img src="images/model.png" alt="Mujer con empaque Empanada Paisana"
+                        class="w-full h-80 object-cover transition-transform duration-500 group-hover:scale-110"
+                        loading="lazy" />
+                </div>
+                <!-- Image 7 - Wide (spans 2 cols) -->
+                <div class="col-span-2 rounded-3xl overflow-hidden group">
+                    <img src="images/modelo empanadas.png" alt="Empaque Empanada Paisana"
+                        class="w-full h-80 object-cover transition-transform duration-500 group-hover:scale-110"
                         loading="lazy" />
                 </div>
             </div>
@@ -459,15 +487,16 @@
                 <!-- Content -->
                 <div class="space-y-8">
                     <div class="inline-flex items-center gap-2 px-4 py-2 bg-white/10 rounded-full">
-                        <span class="text-sm font-semibold text-brand-yellow">Oportunidad de Negocio</span>
+                        <span class="text-sm font-semibold text-brand-yellow" data-i18n="fran_tag">Oportunidad de
+                            Negocio</span>
                     </div>
 
-                    <h2 class="text-4xl md:text-5xl font-bold leading-tight">
+                    <h2 class="text-4xl md:text-5xl font-bold leading-tight" data-i18n="fran_title">
                         Sé parte de nuestra
                         <span class="text-brand-yellow">familia empresarial</span>
                     </h2>
 
-                    <p class="text-xl text-white/80 leading-relaxed">
+                    <p class="text-xl text-white/80 leading-relaxed" data-i18n="fran_desc">
                         Buscamos emprendedores apasionados que quieran llevar el auténtico sabor colombiano a nuevos
                         horizontes. Ofrecemos modelos de franquicia y licenciamiento.
                     </p>
@@ -475,20 +504,21 @@
                     <div class="grid grid-cols-3 gap-6 py-8">
                         <div class="text-center">
                             <div class="text-4xl font-extrabold text-brand-yellow">USA</div>
-                            <div class="text-sm text-white/60 mt-2">Estados Unidos</div>
+                            <div class="text-sm text-white/60 mt-2" data-i18n="fran_usa">Estados Unidos</div>
                         </div>
                         <div class="text-center">
                             <div class="text-4xl font-extrabold text-brand-yellow">CAN</div>
-                            <div class="text-sm text-white/60 mt-2">Canadá</div>
+                            <div class="text-sm text-white/60 mt-2" data-i18n="fran_can">Canadá</div>
                         </div>
                         <div class="text-center">
                             <div class="text-4xl font-extrabold text-white">COL</div>
-                            <div class="text-sm text-white/60 mt-2">Colombia (HQ)</div>
+                            <div class="text-sm text-white/60 mt-2" data-i18n="fran_col">Colombia (HQ)</div>
                         </div>
                     </div>
 
                     <a href="#contacto"
-                        class="inline-flex items-center gap-3 bg-brand-yellow text-brand-navy px-8 py-4 rounded-full font-bold hover:bg-white transition-all">
+                        class="inline-flex items-center gap-3 bg-brand-yellow text-brand-navy px-8 py-4 rounded-full font-bold hover:bg-white transition-all"
+                        data-i18n="btn_info">
                         Solicitar Información
                         <i data-lucide="arrow-right" class="w-5 h-5"></i>
                     </a>
@@ -497,7 +527,7 @@
                 <!-- Image -->
                 <div class="relative">
                     <div class="absolute inset-0 bg-brand-yellow/20 rounded-3xl transform rotate-3"></div>
-                    <img src="images/empanada-serving.png" alt="Servicio premium de empanadas"
+                    <img src="images/francquicia empanadas.png" alt="Equipo Empanada Paisana"
                         class="relative z-10 rounded-3xl shadow-2xl w-full" loading="lazy" />
                 </div>
             </div>
@@ -511,42 +541,48 @@
 
                 <!-- Form -->
                 <div class="bg-white p-10 rounded-3xl shadow-xl">
-                    <h2 class="text-3xl font-bold text-brand-navy mb-2">Contáctanos</h2>
-                    <p class="text-brand-gray mb-8">¿Interesado en franquicias o simplemente quieres saber más?
+                    <h2 class="text-3xl font-bold text-brand-navy mb-2" data-i18n="cont_title">Contáctanos</h2>
+                    <p class="text-brand-gray mb-8" data-i18n="cont_desc">¿Interesado en franquicias o simplemente
+                        quieres saber más?
                         Escríbenos.</p>
 
                     <form id="contact-form" class="space-y-6">
                         <div class="grid md:grid-cols-2 gap-4">
                             <input type="text" name="name" placeholder="Nombre completo *" required
-                                class="w-full px-5 py-4 border-2 border-gray-200 rounded-xl focus:border-brand-orange focus:outline-none transition" />
+                                class="w-full px-5 py-4 border-2 border-gray-200 rounded-xl focus:border-brand-orange focus:outline-none transition"
+                                data-i18n="ph_name" />
                             <input type="email" name="email" placeholder="Correo electrónico *" required
-                                class="w-full px-5 py-4 border-2 border-gray-200 rounded-xl focus:border-brand-orange focus:outline-none transition" />
+                                class="w-full px-5 py-4 border-2 border-gray-200 rounded-xl focus:border-brand-orange focus:outline-none transition"
+                                data-i18n="ph_email" />
                         </div>
 
                         <input type="tel" name="phone" placeholder="Teléfono"
-                            class="w-full px-5 py-4 border-2 border-gray-200 rounded-xl focus:border-brand-orange focus:outline-none transition" />
+                            class="w-full px-5 py-4 border-2 border-gray-200 rounded-xl focus:border-brand-orange focus:outline-none transition"
+                            data-i18n="ph_phone" />
 
                         <select name="interest"
                             class="w-full px-5 py-4 border-2 border-gray-200 rounded-xl focus:border-brand-orange focus:outline-none transition text-brand-gray">
-                            <option value="">¿Cómo podemos ayudarte?</option>
-                            <option value="franquicia">Franquicia</option>
-                            <option value="distribucion">Distribución</option>
-                            <option value="inversion">Inversión</option>
-                            <option value="otro">Otro</option>
+                            <option value="" data-i18n="opt_default">¿Cómo podemos ayudarte?</option>
+                            <option value="franquicia" data-i18n="opt_franchise">Franquicia</option>
+                            <option value="distribucion" data-i18n="opt_dist">Distribución</option>
+                            <option value="inversion" data-i18n="opt_invest">Inversión</option>
+                            <option value="otro" data-i18n="opt_other">Otro</option>
                         </select>
 
                         <textarea name="message" rows="4" placeholder="Tu mensaje *" required
-                            class="w-full px-5 py-4 border-2 border-gray-200 rounded-xl focus:border-brand-orange focus:outline-none transition resize-none"></textarea>
+                            class="w-full px-5 py-4 border-2 border-gray-200 rounded-xl focus:border-brand-orange focus:outline-none transition resize-none"
+                            data-i18n="ph_msg"></textarea>
 
                         <button type="submit"
                             class="w-full bg-brand-navy text-white py-4 rounded-xl font-bold hover:bg-brand-navyDark transition-all flex items-center justify-center gap-3">
-                            Enviar Mensaje
+                            <span data-i18n="btn_send">Enviar Mensaje</span>
                             <i data-lucide="send" class="w-5 h-5"></i>
                         </button>
                     </form>
 
                     <div id="form-success"
-                        class="hidden mt-4 p-4 bg-green-100 border border-green-300 rounded-xl text-green-700">
+                        class="hidden mt-4 p-4 bg-green-100 border border-green-300 rounded-xl text-green-700"
+                        data-i18n="success_msg">
                         ¡Mensaje enviado! Te contactaremos pronto.
                     </div>
                 </div>
@@ -554,9 +590,10 @@
                 <!-- Info -->
                 <div class="space-y-8">
                     <div>
-                        <img src="images/empanada paisana logo.png" alt="Empanada Paisana Logo" class="h-24 mb-8">
+                        <img src="images/logo empanada paisana.png" alt="Empanada Paisana Logo" class="h-24 mb-8">
 
-                        <h3 class="text-xl font-bold text-brand-navy mb-4">Contacto Directo</h3>
+                        <h3 class="text-xl font-bold text-brand-navy mb-4" data-i18n="contact_direct">Contacto Directo
+                        </h3>
                         <a href="mailto:contacto@empanadapaisana.com"
                             class="text-2xl font-bold text-brand-orange hover:text-brand-navy transition block mb-2">
                             contacto@empanadapaisana.com
@@ -564,7 +601,7 @@
                     </div>
 
                     <div>
-                        <h3 class="text-xl font-bold text-brand-navy mb-4">Síguenos</h3>
+                        <h3 class="text-xl font-bold text-brand-navy mb-4" data-i18n="follow_us">Síguenos</h3>
                         <div class="flex gap-4">
                             <a href="#"
                                 class="w-12 h-12 bg-brand-navy rounded-full flex items-center justify-center text-white hover:bg-brand-orange transition"
@@ -585,8 +622,8 @@
                     </div>
 
                     <div class="p-6 bg-brand-yellow/20 rounded-2xl">
-                        <h4 class="font-bold text-brand-navy mb-2">🌎 Presencia Global</h4>
-                        <p class="text-brand-gray text-sm">
+                        <h4 class="font-bold text-brand-navy mb-2" data-i18n="global_title">🌎 Presencia Global</h4>
+                        <p class="text-brand-gray text-sm" data-i18n="global_desc">
                             Con sede en Colombia, llevando el sabor auténtico a Estados Unidos y Canadá.
                         </p>
                     </div>
@@ -600,17 +637,18 @@
         <div class="max-w-7xl mx-auto px-6">
             <div class="flex flex-col md:flex-row justify-between items-center gap-8">
                 <div class="flex items-center gap-4">
-                    <img src="images/empanada paisana logo.png" alt="Logo" class="h-12 brightness-0 invert">
+                    <img src="images/logo empanada paisana.png" alt="Logo" class="h-12 brightness-0 invert">
                 </div>
 
                 <div class="flex gap-8 text-sm">
-                    <a href="#historia" class="hover:text-brand-yellow transition">Historia</a>
-                    <a href="#producto" class="hover:text-brand-yellow transition">Producto</a>
-                    <a href="#galeria" class="hover:text-brand-yellow transition">Galería</a>
-                    <a href="#franquicias" class="hover:text-brand-yellow transition">Franquicias</a>
+                    <a href="#historia" class="hover:text-brand-yellow transition" data-i18n="nav_history">Historia</a>
+                    <a href="#producto" class="hover:text-brand-yellow transition" data-i18n="nav_product">Producto</a>
+                    <a href="#galeria" class="hover:text-brand-yellow transition" data-i18n="nav_gallery">Galería</a>
+                    <a href="#franquicias" class="hover:text-brand-yellow transition"
+                        data-i18n="nav_franchise">Franquicias</a>
                 </div>
 
-                <p class="text-white/60 text-sm">
+                <p class="text-white/60 text-sm" data-i18n="copyright">
                     © 2026 Empanada Paisana™. Todos los derechos reservados.
                 </p>
             </div>
@@ -692,8 +730,197 @@
             });
         }
 
-        // Reinitialize icons
+        // Language Support
+        const translations = {
+            es: {
+                nav_home: "Inicio",
+                nav_history: "Historia",
+                nav_product: "Producto",
+                nav_gallery: "Galería",
+                nav_franchise: "Franquicias",
+                nav_contact: "Contacto",
+                btn_talk: "¡Hablemos!",
+                hero_tag: "Desde 1970 • Tradición Paisa",
+                hero_title: "El Sabor de<br><span class='text-brand-orange'>Nuestra Tierra</span>",
+                hero_desc: "Más de 50 años llevando el auténtico sabor de la empanada colombiana a tu mesa. Receta familiar, ingredientes frescos, amor por la tradición.",
+                btn_product: "Conoce Nuestro Producto",
+                btn_franchise: "Franquicias",
+                stat_years: "Años de Tradición",
+                stat_artisan: "Artesanal",
+                stat_countries: "Países",
+                hist_tag: "Nuestra Historia",
+                hist_title: "De la cocina de mamá al mundo",
+                hist_p1: "<strong class='text-brand-navy'>No es solo masa y relleno.</strong> Es la memoria de generaciones. Empanada Paisana™ nació hace más de 50 años en una pequeña cocina en Apía, Risaralda, donde nuestra abuela \"Mimia\" perfeccionó una receta que ahora viaja por el mundo.",
+                hist_p2: "Cada empanada lleva consigo el <span class='text-brand-orange font-semibold'>amor por lo auténtico</span>, el respeto por los ingredientes y el orgullo de nuestra tierra paisa.",
+                hist_quote: "\"La nostalgia tiene sabor, y ese sabor es nuestra empanada.\"",
+                hist_role: "— Fundadora, Empanada Paisana",
+                prod_tag: "Nuestro Producto",
+                prod_title: "Hecha con Amor,<br>Perfecta por Tradición",
+                prod_desc: "Cada empanada es una obra de arte culinaria: masa de maíz crocante, relleno jugoso y el sazón que solo la tradición puede dar.",
+                card_recipe_title: "Receta Maestra",
+                card_recipe_desc: "Inspirada en la cocina paisa auténtica. Más de 50 años perfeccionando cada detalle.",
+                card_fresh_title: "Ingredientes Frescos",
+                card_fresh_desc: "Maíz de verdad, vegetales frescos y carne seleccionada. Sin conservantes artificiales.",
+                card_hands_title: "Hecha a Mano",
+                card_hands_desc: "Cada empanada es moldeada con cariño, siguiendo el método tradicional de nuestras abuelas.",
+                gal_tag: "Galería",
+                gal_title: "El Arte de la Empanada",
+                fran_tag: "Oportunidad de Negocio",
+                fran_title: "Sé parte de nuestra <span class='text-brand-yellow'>familia empresarial</span>",
+                fran_desc: "Buscamos emprendedores apasionados que quieran llevar el auténtico sabor colombiano a nuevos horizontes. Ofrecemos modelos de franquicia y licenciamiento.",
+                fran_usa: "Estados Unidos",
+                fran_can: "Canadá",
+                fran_col: "Colombia (HQ)",
+                btn_info: "Solicitar Información",
+                cont_title: "Contáctanos",
+                cont_desc: "¿Interesado en franquicias o simplemente quieres saber más? Escríbenos.",
+                ph_name: "Nombre completo *",
+                ph_email: "Correo electrónico *",
+                ph_phone: "Teléfono",
+                opt_default: "¿Cómo podemos ayudarte?",
+                opt_franchise: "Franquicia",
+                opt_dist: "Distribución",
+                opt_invest: "Inversión",
+                opt_other: "Otro",
+                ph_msg: "Tu mensaje *",
+                btn_send: "Enviar Mensaje",
+                success_msg: "¡Mensaje enviado! Te contactaremos pronto.",
+                contact_direct: "Contacto Directo",
+                follow_us: "Síguenos",
+                global_title: "🌎 Presencia Global",
+                global_desc: "Con sede en Colombia, llevando el sabor auténtico a Estados Unidos y Canadá.",
+                copyright: "© 2026 Empanada Paisana™. Todos los derechos reservados."
+            },
+            en: {
+                nav_home: "Home",
+                nav_history: "Our Story",
+                nav_product: "Product",
+                nav_gallery: "Gallery",
+                nav_franchise: "Franchise",
+                nav_contact: "Contact",
+                btn_talk: "Let's Talk!",
+                hero_tag: "Since 1970 • Paisa Tradition",
+                hero_title: "The Taste of<br><span class='text-brand-orange'>Our Land</span>",
+                hero_desc: "Over 50 years bringing the authentic taste of Colombian empanadas to your table. Family recipe, fresh ingredients, love for tradition.",
+                btn_product: "Discover Our Product",
+                btn_franchise: "Franchise",
+                stat_years: "Years of Tradition",
+                stat_artisan: "Artisanal",
+                stat_countries: "Countries",
+                hist_tag: "Our Story",
+                hist_title: "From mom's kitchen to the world",
+                hist_p1: "<strong class='text-brand-navy'>It's not just dough and filling.</strong> It's the memory of generations. Empanada Paisana™ was born over 50 years ago in a small kitchen in Apía, Risaralda, where our grandmother \"Mimia\" perfected a recipe that now travels the world.",
+                hist_p2: "Each empanada carries with it the <span class='text-brand-orange font-semibold'>love for the authentic</span>, respect for ingredients, and the pride of our Paisa land.",
+                hist_quote: "\"Nostalgia has a flavor, and that flavor is our empanada.\"",
+                hist_role: "— Founder, Empanada Paisana",
+                prod_tag: "Our Product",
+                prod_title: "Made with Love,<br>Perfect by Tradition",
+                prod_desc: "Each empanada is a culinary masterpiece: crispy corn dough, juicy filling, and the seasoning that only tradition can give.",
+                card_recipe_title: "Master Recipe",
+                card_recipe_desc: "Inspired by authentic Paisa cuisine. Over 50 years perfecting every detail.",
+                card_fresh_title: "Fresh Ingredients",
+                card_fresh_desc: "Real corn, fresh vegetables, and selected meat. No artificial preservatives.",
+                card_hands_title: "Handmade",
+                card_hands_desc: "Each empanada is molded with care, following the traditional method of our grandmothers.",
+                gal_tag: "Gallery",
+                gal_title: "The Art of the Empanada",
+                fran_tag: "Business Opportunity",
+                fran_title: "Be part of our <span class='text-brand-yellow'>business family</span>",
+                fran_desc: "We are looking for passionate entrepreneurs who want to take the authentic Colombian flavor to new horizons. We offer franchise and licensing models.",
+                fran_usa: "United States",
+                fran_can: "Canada",
+                fran_col: "Colombia (HQ)",
+                btn_info: "Request Information",
+                cont_title: "Contact Us",
+                cont_desc: "Interested in franchises or just want to know more? Write to us.",
+                ph_name: "Full Name *",
+                ph_email: "Email Address *",
+                ph_phone: "Phone",
+                opt_default: "How can we help you?",
+                opt_franchise: "Franchise",
+                opt_dist: "Distribution",
+                opt_invest: "Investment",
+                opt_other: "Other",
+                ph_msg: "Your Message *",
+                btn_send: "Send Message",
+                success_msg: "Message sent! We will contact you soon.",
+                contact_direct: "Direct Contact",
+                follow_us: "Follow Us",
+                global_title: "🌎 Global Presence",
+                global_desc: "Based in Colombia, bringing authentic flavor to the United States and Canada.",
+                copyright: "© 2026 Empanada Paisana™. All rights reserved."
+            }
+        };
+
+        function updateLanguage(lang) {
+            localStorage.setItem('empanada_lang', lang);
+
+            document.querySelectorAll('[data-i18n]').forEach(element => {
+                const key = element.getAttribute('data-i18n');
+                if (translations[lang][key]) {
+                    if (element.tagName === 'INPUT' || element.tagName === 'TEXTAREA') {
+                        element.placeholder = translations[lang][key];
+                    } else if (element.tagName === 'OPTION') {
+                        element.text = translations[lang][key];
+                    } else {
+                        element.innerHTML = translations[lang][key];
+                    }
+                }
+            });
+
+            // Update Ticker separately as it needs to be reconstructed or we duplicate the spans
+            // For simplicity, we'll leave the ticker in Spanish for now essentially acting as brand elements, 
+            // or we could add specific IDs to them.
+            // Let's implement a simple direct text swap for the specific ticker parts if needed later.
+        }
+
+        function initLanguage() {
+            const savedLang = localStorage.getItem('empanada_lang');
+            const browserLang = navigator.language.startsWith('en') ? 'en' : 'es';
+            const lang = savedLang || browserLang;
+
+            // Create Language Switcher
+            const navContainer = document.querySelector('.hidden.lg\\:flex.items-center.gap-8');
+            if (navContainer) {
+                const switcher = document.createElement('button');
+                switcher.className = "flex items-center gap-1 px-3 py-1 rounded-full border border-brand-orange/30 text-brand-navy hover:bg-brand-orange/10 transition text-sm font-semibold";
+                // Show the OPPOSITE language as the option
+                switcher.innerHTML = `<i data-lucide="globe" class="w-4 h-4 text-brand-yellow"></i> <span id="lang-label">${lang === 'en' ? 'ES' : 'EN'}</span>`;
+                switcher.onclick = () => {
+                    const current = localStorage.getItem('empanada_lang') || 'es';
+                    const next = current === 'es' ? 'en' : 'es';
+                    updateLanguage(next);
+                    // If we just switched TO 'next', we want the button to show 'current' (the one we left)
+                    document.getElementById('lang-label').innerText = current.toUpperCase();
+                };
+                navContainer.appendChild(switcher);
+                lucide.createIcons();
+            }
+
+            // Add to mobile menu as well
+            const mobileMenu = document.getElementById('mobile-menu');
+            if (mobileMenu) {
+                const mobileSwitcher = document.createElement('button');
+                mobileSwitcher.className = "absolute top-6 left-6 w-14 h-14 bg-white/10 rounded-2xl flex items-center justify-center text-white hover:bg-white/20 transition text-xl font-bold";
+                // Show the OPPOSITE language as the option
+                mobileSwitcher.innerText = lang === 'en' ? 'ES' : 'EN';
+                mobileSwitcher.onclick = () => {
+                    const current = localStorage.getItem('empanada_lang') || 'es';
+                    const next = current === 'es' ? 'en' : 'es';
+                    updateLanguage(next);
+                    // If we just switched TO 'next', we want the button to show 'current' (the one we left)
+                    mobileSwitcher.innerText = current.toUpperCase();
+                };
+                mobileMenu.appendChild(mobileSwitcher);
+            }
+
+            updateLanguage(lang);
+        }
+
+        // Initialize icons
         lucide.createIcons();
+        // Init Language
+        document.addEventListener('DOMContentLoaded', initLanguage);
     </script>
 </body>
 
